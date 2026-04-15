@@ -1,0 +1,154 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/Poppins-Regular.ttf") format(truetype);
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/Poppins-Bold.ttf") format(truetype);
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("assets/fonts/Poppins-ExtraBold.ttf") format(truetype);
+  font-weight: 800;
+  font-style: normal;
+}
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --off-white: hsl(0, 0%, 94%);
+  --light-grey: hsl(0, 0%, 86%);
+  --smokey-grey: hsl(0, 1%, 44%);
+  --off-black: hsl(0, 0%, 8%);
+  --purple: hsl(259, 100%, 65%);
+  --light-red: hsl(0, 100%, 67%);
+}
+
+body {
+  background-color: var(--light-grey);
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.error {
+  color: var(--light-red);
+  border-color: var(--light-red);
+}
+
+.app {
+  min-width: 400px;
+  min-height: 50px;
+  background-color: var(--white);
+  padding: 2rem 3rem;
+  border-radius: 10px 10px 45px 10px;
+}
+
+form .date-group {
+  display: flex;
+  justify-content: start;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+form label {
+  display: block;
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: var(--smokey-grey);
+  padding: 5px 5px 5px 0;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid var(--light-grey);
+  border-radius: 5px;
+  width: 90px;
+  cursor: pointer;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+form input:focus {
+  outline: 1px solid var(--purple);
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+form .err-box {
+  display: block;
+  font-style: italic;
+  font-size: 11px;
+  margin: 10px 0;
+  font-weight: 400;
+  color: var(--light-red);
+  opacity: 0;
+  transition: visible 0.2s ease;
+}
+
+form .err-box.visible {
+  opacity: 1;
+}
+
+form .err-txt {
+  color: var(--light-red);
+}
+
+form .err-input {
+  border-color: var(--light-red);
+}
+
+form .divider {
+  position: relative;
+  border-top: 1px solid var(--light-grey);
+  margin: 1.5rem 0;
+}
+
+form .arr-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+  border: none;
+  background-color: var(--purple);
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: background-color 0.3s ease;
+}
+
+form .arr-btn:hover {
+  background-color: var(--off-black);
+}
+
+form .arr-btn img {
+  width: 30px;
+  height: 30px;
+}
+
+.age-calc p {
+  font-size: 42px;
+  margin: 1rem 0;
+  font-style: italic;
+}
+
+.age-calc span {
+  color: var(--purple);
+}
