@@ -8,8 +8,7 @@ This project is a solution to the [Frontend Mentor Age Calculator App challenge]
 
 ## 🚀 Live Demo
 
-- 🔗 Live Site: [Your Live URL Here]
-- 💻 Solution: [Your Solution URL Here]
+- 🔗 Live Site: [Age calculator](https://bahaamedhat1.github.io/Age-Calculater-Frontend-mentor-solution/)
 
 ---
 
